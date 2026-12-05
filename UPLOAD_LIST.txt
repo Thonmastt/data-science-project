@@ -1,0 +1,13 @@
+Upload these paths to the repository root, preserving folders.
+Do not upload the outer folder or a ZIP archive.
+
+.gitignore
+README.md
+analysis.py
+fetch_data.py
+images/cpu_vs_price.png
+images/price_by_ram.png
+requirements.txt
+results/price_by_ram.csv
+results/summary.json
+UPLOAD_LIST.txt

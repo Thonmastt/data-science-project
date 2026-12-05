@@ -1,0 +1,39 @@
+{
+  "rows": 238,
+  "columns": 16,
+  "median_price": 1333.0,
+  "cpu_price_pearson_r": 0.36666555892588615,
+  "ram_price_pearson_r": 0.5492972971857841,
+  "ram_groups": [
+    {
+      "RAM_GB": 4,
+      "count": 33,
+      "median": 888.0,
+      "mean": 909.82
+    },
+    {
+      "RAM_GB": 6,
+      "count": 6,
+      "median": 811.5,
+      "mean": 829.33
+    },
+    {
+      "RAM_GB": 8,
+      "count": 184,
+      "median": 1396.0,
+      "mean": 1508.83
+    },
+    {
+      "RAM_GB": 12,
+      "count": 1,
+      "median": 2125.0,
+      "mean": 2125.0
+    },
+    {
+      "RAM_GB": 16,
+      "count": 14,
+      "median": 2355.0,
+      "mean": 2377.79
+    }
+  ]
+}
